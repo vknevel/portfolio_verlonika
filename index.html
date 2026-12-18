@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veronika Kalgushkina — Продуктовый дизайнер</title>
+<meta name="description" content="Продуктовый дизайнер с техническим образованием. Цифровые продукты и сложные системы.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veronika Kalgushkina — Продуктовый дизайнер">
+<meta property="og:description" content="Продуктовый дизайнер с техническим образованием. Цифровые продукты и сложные системы.">
+<!-- add when the site has a domain: <meta property="og:image" content="https://YOUR-DOMAIN/og.png"> (1200x630) -->
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23F08A5D%27/%3E%3Cg fill=%27%23161513%27%3E%3Crect x=%279%27 y=%279%27 width=%272%27 height=%2714%27/%3E%3Crect x=%2713%27 y=%279%27 width=%271%27 height=%2714%27/%3E%3Crect x=%2716%27 y=%279%27 width=%273%27 height=%2714%27/%3E%3Crect x=%2721%27 y=%279%27 width=%271%27 height=%2714%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Mrs+Saint+Delafield&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="vk-sunset" aria-hidden="true"></div>
+<div class="vk-tram" aria-hidden="true"><svg width="190" height="58" viewBox="0 0 190 58" fill="none"><path d="M95 2v8M80 2l15 8 15-8" stroke="currentColor" stroke-width="1.2"></path><rect x="6" y="10" width="178" height="36" rx="4" fill="#F08A5D"></rect><rect x="6" y="36" width="178" height="10" fill="#F4EEE2"></rect><g fill="#FFFFFF" opacity=".9"><rect x="14" y="16" width="16" height="14" rx="1"></rect><rect x="36" y="16" width="16" height="14" rx="1"></rect><rect x="58" y="16" width="16" height="14" rx="1"></rect><rect x="80" y="16" width="12" height="26" rx="1"></rect><rect x="98" y="16" width="16" height="14" rx="1"></rect><rect x="120" y="16" width="16" height="14" rx="1"></rect><rect x="142" y="16" width="16" height="14" rx="1"></rect><rect x="164" y="16" width="14" height="14" rx="1"></rect></g><text x="150" y="43" font-family="monospace" font-size="7" fill="#111">1</text><circle cx="36" cy="50" r="5" fill="currentColor"></circle><circle cx="58" cy="50" r="5" fill="currentColor"></circle><circle cx="132" cy="50" r="5" fill="currentColor"></circle><circle cx="154" cy="50" r="5" fill="currentColor"></circle><path d="M0 56h190" stroke="currentColor" stroke-width="1"></path></svg><span class="vk-tram-ding">din din!</span></div>
+<div style="min-height: 100vh; background: var(--bg); color: var(--fg); font-family: 'Geist', Inter, system-ui, sans-serif; display: flex; align-items: stretch">
+
+  
+
+  <div class="vk-cursor" id="vk-cursor" aria-hidden="true"><span class="vk-cbars"><i style="width: 1px"></i><i style="width: 3px"></i><i style="width: 1px"></i><i style="width: 2px"></i><i style="width: 1px"></i><i style="width: 4px"></i><i style="width: 1px"></i></span><span class="vk-cursor-label">Открыть проект</span></div>
+
+  <!-- Main column -->
+  <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column">
+
+    <!-- Mobile / tablet bar: always on top, opens instantly -->
+    <div class="vk-mbar" style="background: var(--bg); border-bottom: 1px solid var(--line)">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 12px 6px 20px; min-height: 56px; box-sizing: border-box">
+        <a href="#about" style="font-family: 'Geist Mono', monospace; font-size: 14px; color: var(--fg)">veronika_k</a>
+        <div style="display: flex; align-items: center; gap: 8px; min-width: 0">
+          <span id="vk-mlabel" style="font-size: 15px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis"></span>
+          <button type="button" class="vk-theme" data-theme-toggle aria-label="Включить тёмную тему" style="width: 44px; height: 44px; padding: 0; background: transparent; color: var(--fg); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"></circle><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"></path></svg></button>
+          <button type="button" id="vk-mtoggle" aria-expanded="false" aria-controls="vk-mmenu" aria-label="Открыть меню" style="width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: var(--fg); display: flex; align-items: center; justify-content: center; cursor: pointer">
+            <span class="vk-ic-open"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 8h16M4 16h16"></path></svg></span>
+            <span class="vk-ic-close" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
+          </button>
+        </div>
+      </div>
+      <nav hidden id="vk-mmenu" aria-label="Портфолио" style="padding: 4px 20px 16px; font-size: 18px; border-top: 1px solid var(--hair); max-height: calc(100vh - 57px); overflow-y: auto; box-sizing: border-box">
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            <a href="#research" data-id="research" class="vk-item " aria-current="false" style="--hl: #FBD5DF; display: flex; gap: 10px; min-height: 44px; align-items: center; padding-left: 0px">
+              <span style="font-family: 'Geist Mono', monospace; color: var(--glyph); white-space: pre">├</span>
+              <span class="vk-text">unistream · исследование</span>
+            </a><a href="#samto" data-id="samto" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">samto</span></a><a href="#misty" data-id="misty" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">misty</span></a><a href="#osint" data-id="osint" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">osint</span></a>
+          
+            
+          
+            <a href="#contact" data-id="contact" class="vk-item " aria-current="false" style="--hl: #D5EFDD; display: flex; gap: 10px; min-height: 44px; align-items: center; padding-left: 0px">
+              <span style="font-family: 'Geist Mono', monospace; color: var(--glyph); white-space: pre">└</span>
+              <span class="vk-text">контакты</span>
+            </a>
+          
+          <a href="#contact" class="vk-mclose" style="display: flex; align-items: center; min-height: 44px; color: var(--muted)">[связаться]</a>
+        </nav>
+    </div>
+
+    <!-- Top info row, Gil Huybrecht-style -->
+    <header id="about" class="vk-head" style="display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 32px">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <h1 style="margin: 0; font-size: clamp(36px, 4.4vw, 64px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 400">Veronika Kalgushkina <span style="color: var(--sub)">Продуктовый дизайнер</span></h1>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px">
+          <a class="vk-pill vk-type" href="#contact" data-more=", читаю все письма" aria-label="Почта, читаю все письма"><span>Почта<span class="vk-more"></span><span class="vk-caret"></span></span></a>
+          <a class="vk-pill vk-type" href="https://www.linkedin.com/in/veronika-kalgushkina-06b1a4283/" data-more=", мой профиль" aria-label="LinkedIn, мой профиль"><span>LinkedIn<span class="vk-more"></span><span class="vk-caret"></span></span></a>
+          <a class="vk-pill vk-type" href="https://drive.google.com/file/d/1zYrRWaG2-H3eUwT3imxC78I4ADRmSnhI/view?usp=sharing" data-more=", моё резюме" aria-label="CV, моё резюме"><span>Резюме<span class="vk-more"></span><span class="vk-caret"></span></span></a>
+          <a class="vk-pill vk-type" href="#contact" data-more=", давайте знакомиться" aria-label="Открыта к проектам, давайте знакомиться"><span style="width: 6px; height: 6px; border-radius: 50%; background: #2FA35B"></span><span>Открыта к проектам<span class="vk-more"></span><span class="vk-caret"></span></span></a>
+          <span class="vk-milan" style="position: relative; display: inline-flex">
+            <button type="button" class="vk-pill vk-type vk-milan-btn" data-more=" + удалённо" aria-label="Милан и удалённо" aria-expanded="false" aria-controls="vk-milan-pop"><span>Милан<span class="vk-more"></span><span class="vk-caret"></span></span></button>
+            <div id="vk-milan-pop" class="vk-milan-pop" hidden>
+              <div class="vk-tkstage">
+              <div class="vk-ticket" role="group" aria-label="Билет в Милан">
+                <span class="vk-tk-gloss" aria-hidden="true"></span>
+                <span class="vk-tk-script" aria-hidden="true">запланировать встречу</span>
+                <div class="vk-tk-art"><img class="vk-tk-img" alt="" src="art/vrubel-swan-princess.jpg"><span class="vk-tk-v">MILANO</span><span class="vk-tk-cap">Врубель, «Царевна-лебедь»</span></div>
+                <div class="vk-tk-info">
+                  <div class="vk-tk-title"><span>одна</span><b class="vk-tk-what">встреча за кофе</b></div>
+                  <div class="vk-tk-fields">
+                    <span>ЗОНА:</span><span class="vk-tk-zone">МИЛАН + УДАЛЁННО</span>
+                    <span>СТАТУС:</span><span class="vk-tk-status">НЕ АКТИВИРОВАН</span>
+                  </div>
+                  <span class="vk-tk-hole" aria-hidden="true"></span>
+                  <div class="vk-tk-stamp" aria-live="polite"></div>
+                </div>
+                <div class="vk-tk-code" aria-hidden="true"><span class="vk-tk-num">93248910034</span><span class="vk-tk-bars"><i style="height: 3px"></i><i style="height: 1px"></i><i style="height: 2px"></i><i style="height: 4px"></i><i style="height: 1px"></i><i style="height: 1px"></i><i style="height: 3px"></i><i style="height: 2px"></i><i style="height: 1px"></i><i style="height: 4px"></i><i style="height: 2px"></i><i style="height: 1px"></i><i style="height: 3px"></i><i style="height: 1px"></i><i style="height: 2px"></i><i style="height: 4px"></i><i style="height: 1px"></i><i style="height: 2px"></i><i style="height: 1px"></i><i style="height: 3px"></i><i style="height: 1px"></i><i style="height: 4px"></i></span></div>
+              </div>
+              <button type="button" class="vk-validator vk-tk-validate"><span class="vk-v-slot" aria-hidden="true"></span><span class="vk-v-led" aria-hidden="true"></span><span class="vk-v-label">Активировать</span><span class="vk-v-screen" aria-hidden="true">ATM</span></button>
+              </div>
+              <a class="vk-tk-book vk-sr" href="#contact" hidden>запланировать встречу</a>
+              <div class="vk-aperitivo">
+                <div class="vk-tk-row" style="font-weight: 500"><span>MILANO</span><span class="vk-ap-time">18:00</span></div>
+                <p style="margin: 10px 0 14px; font-family: 'Geist', sans-serif; font-size: 17px; line-height: 1.3; letter-spacing: -0.01em">Время аперитива. Если вы в Милане, давайте встретимся и поговорим о дизайне.</p>
+                <a class="vk-pill" href="#contact" style="background: #111; color: #FFFFFF">Давайте встретимся</a>
+              </div>
+            </div>
+          </span>
+
+        </div>
+      </div>
+      <p class="vk-intro">Я UX/UI-дизайнер с техническим образованием. Проектирую цифровые продукты и превращаю сложные задачи в понятные, устойчивые решения. Учусь в Politecnico di Milano и работаю на стыке дизайна, технологий и продуктового мышления.</p>
+    </header>
+
+    <!-- Body: tree menu + cases -->
+    <div class="vk-body" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+
+      <!-- Tree menu, red_mad_robot-style -->
+      <nav aria-label="Портфолио" class="vk-tree vk-nav" style="flex: 1 1 200px; max-width: 230px; font-size: 15px; line-height: 1.5">
+        <div style="font-family: 'Geist Mono', monospace; font-size: 15px; margin-bottom: 28px">veronika_k</div>
+        <div style="display: flex; flex-direction: column">
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            <a href="#research" data-id="research" class="vk-item " aria-current="false" style="--hl: #FBD5DF; display: flex; gap: 10px; padding-left: 0px">
+              <span style="font-family: 'Geist Mono', monospace; color: var(--glyph); white-space: pre">├</span>
+              <span class="vk-text">unistream · исследование</span>
+            </a><a href="#samto" data-id="samto" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">samto</span></a><a href="#misty" data-id="misty" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">misty</span></a><a href="#osint" data-id="osint" class="vk-item" style="--hl:#E3D9FB;display:flex;gap:10px;align-items:center"><span style="font-family:monospace">├</span><span class="vk-text">osint</span></a>
+          
+            
+          
+            <a href="#contact" data-id="contact" class="vk-item " aria-current="false" style="--hl: #D5EFDD; display: flex; gap: 10px; padding-left: 0px">
+              <span style="font-family: 'Geist Mono', monospace; color: var(--glyph); white-space: pre">└</span>
+              <span class="vk-text">контакты</span>
+            </a>
+          
+        </div>
+        <a href="#contact" style="display: inline-block; margin-top: 28px; color: var(--muted)">[связаться]</a>
+        <button type="button" class="vk-theme" data-theme-toggle aria-label="Включить тёмную тему" style="display: block; margin-top: 8px; padding: 0; background: none; color: var(--muted)">[<span class="vk-theme-label">тёмная</span>]</button>
+      </nav>
+
+      <!-- Cases -->
+      <main id="work" class="vk-work" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+
+        <h2 class="vk-work-h" style="font-size: clamp(36px, 4.4vw, 64px); line-height: 1; letter-spacing: -0.03em; font-weight: 400">Избранные проекты</h2>
+
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+<article id="samto" class="vk-case" style="display:flex;flex-direction:column;gap:20px"><div class="vk-casehead"><a href="cases/samto.html" class="vk-casetitle"><span>Samto app</span></a><div class="vk-cell"><span class="vk-tag" style="background:#E3D9FB">UI/UX</span></div><div class="vk-cell"></div><div class="vk-cell" style="color:var(--text)">Мобильное приложение для психологической самопомощи и выполнения практик.</div></div><a class="vk-frames vk-link" href="cases/samto.html" data-title="Samto app"><img class="vk-frame" src="assets/samto-cover.avif" alt="Samto app" style="width:100%;height:auto;grid-column:1 / -1;border-radius:14px"></a></article>
+<article id="research" class="vk-case" style="display:flex;flex-direction:column;gap:20px"><div class="vk-casehead"><a href="cases/research.html" class="vk-casetitle"><span>UX-исследование Unistream</span></a><div class="vk-cell"><span class="vk-tag" style="background:#E3D9FB">Исследование</span></div><div class="vk-cell"></div><div class="vk-cell" style="color:var(--text)">Исследование мобильного банка и сценариев международных денежных переводов.</div></div><a class="vk-frames vk-link" href="cases/research.html" data-title="UX-исследование Unistream"><img class="vk-frame" src="assets/research-cover.avif" alt="UX-исследование Unistream" style="width:100%;height:auto;grid-column:1 / -1;border-radius:14px"></a></article>
+<article id="misty" class="vk-case" style="display:flex;flex-direction:column;gap:20px"><div class="vk-casehead"><a href="cases/misty.html" class="vk-casetitle"><span>Misty Ecosystem Platform</span></a><div class="vk-cell"><span class="vk-tag" style="background:#E3D9FB">UI/UX</span></div><div class="vk-cell"></div><div class="vk-cell" style="color:var(--text)">B2B-платформа для сотрудничества компаний и развития лояльности внутри экосистемы.</div></div><a class="vk-frames vk-link" href="cases/misty.html" data-title="Misty Ecosystem Platform"><img class="vk-frame" src="assets/misty-cover.webp" alt="Misty Ecosystem Platform" style="width:100%;height:auto;grid-column:1 / -1;border-radius:14px"></a></article>
+<article id="osint" class="vk-case" style="display:flex;flex-direction:column;gap:20px"><div class="vk-casehead"><a href="cases/osint.html" class="vk-casetitle"><span>OSINT Tool</span></a><div class="vk-cell"><span class="vk-tag" style="background:#E3D9FB">UI/UX</span></div><div class="vk-cell"></div><div class="vk-cell" style="color:var(--text)">B2B-платформа для поиска и анализа данных об аудитории в маркетинге, продажах и исследованиях.</div></div><a class="vk-frames vk-link" href="cases/osint.html" data-title="OSINT Tool"><img class="vk-frame" src="assets/osint-cover.avif" alt="OSINT Tool" style="width:100%;height:auto;grid-column:1 / -1;border-radius:14px"></a></article>
+          
+        
+
+        <!-- Contact -->
+        <section id="contact" style="position: relative; display: flex; flex-direction: column; gap: 28px; padding-top: 40px; border-top: 1px solid var(--line)">
+          <h2 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0">Давайте работать вместе!</h2>
+          <canvas id="vk-foot" aria-hidden="true" style="display: block; width: 100%; height: 240px; touch-action: pan-y; cursor: crosshair"></canvas>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px">
+            <a class="vk-pill" href="mailto:va.kalgushkina@gmail.com">Написать на почту</a>
+            <a class="vk-pill" href="https://www.linkedin.com/in/veronika-kalgushkina-06b1a4283/">LinkedIn ↗</a>
+            <a class="vk-pill" href="https://t.me/alirenaa">Telegram ↗</a>
+            <a class="vk-pill" href="https://drive.google.com/file/d/1zYrRWaG2-H3eUwT3imxC78I4ADRmSnhI/view?usp=sharing">Резюме ↗</a>
+          </div>
+          <div class="vk-footrow" style="display: flex; justify-content: space-between; font-family: 'Geist Mono', monospace; font-size: 12px; color: var(--muted); padding-top: 24px">
+            <span>© 2026 Veronika Kalgushkina</span>
+            <span>Сделано в Милане.</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Spine, like the Aftersun box edge -->
+  <div class="vk-side vk-spine" aria-hidden="true" style="flex: 0 0 26px">
+    <div style="flex: 6 1 0; background: #F08A5D"></div>
+    <div style="flex: 0 0 120px; background: var(--bg); padding: 10px 4px; box-sizing: border-box"><div class="vk-barcode" style="height: 100%"></div></div>
+    <div style="flex: 2 1 0; background: #C9B8E8"></div>
+  </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
