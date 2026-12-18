@@ -208,3 +208,5 @@ button.vk-validator .vk-v-screen{margin-top:8px;color:var(--muted)}
 .vk-intro{max-width:740px;margin:0;padding:22px 0;color:var(--text);font-size:clamp(18px,2vw,24px);line-height:1.45}
 .vk-tree .vk-item{min-height:30px!important}
 .case-images{display:grid;gap:16px;margin:0 0 16px}.case-images img{display:block;width:100%;height:auto;border-radius:14px}
+
+.vk-lang{display:inline-flex;align-items:center;gap:3px;font:12px "Geist Mono",monospace;color:var(--muted);margin-right:8px}.vk-lang button{border:0;background:none;color:inherit;padding:6px 2px;cursor:pointer;font:inherit}.vk-lang button.active{color:var(--fg);font-weight:600}.vk-lang button:focus-visible{outline:2px solid var(--accent)}

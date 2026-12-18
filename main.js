@@ -71,7 +71,7 @@ class App {
       const link = e.target && e.target.closest ? e.target.closest('.vk-link') : null;
       if (link) {
         if (!shown) { x = tx; y = ty; shown = true; el.classList.add('on'); }
-        const t = 'Открыть ' + (link.getAttribute('data-title') || 'проект');
+        const isRu = localStorage.getItem('portfolio-language') === 'ru'; const t = (isRu ? 'Открыть ' : 'Open ') + (link.getAttribute('data-title') || (isRu ? 'проект' : 'project'));
         if (label.textContent !== t) label.textContent = t;
       } else if (shown) { shown = false; el.classList.remove('on'); }
       if (!raf) raf = requestAnimationFrame(loop);
@@ -241,14 +241,14 @@ class App {
       img.src = a.src; img.alt = a.artist + ', ' + a.name;
       capEl.textContent = a.artist + ', ' + a.name;
       ticket.style.setProperty('--paper', ap ? '#E8734A' : PAPER[lastPaper]);
-      whatEl.textContent = ap ? 'spritz' : 'встреча за кофе';
-      zoneEl.textContent = ap ? 'МИЛАН, ЛИЧНО' : 'МИЛАН + УДАЛЁННО';
-      script.textContent = ap ? 'давайте встретимся' : 'запланировать встречу';
-      book.textContent = ap ? 'давайте встретимся' : 'запланировать встречу';
+      whatEl.textContent = ap ? 'spritz' : 'coffee chat';
+      zoneEl.textContent = ap ? 'MILAN, IN PERSON' : 'MILAN + REMOTE';
+      script.textContent = ap ? 'let’s meet' : 'book the chat';
+      book.textContent = ap ? 'let’s meet' : 'book the chat';
       numEl.textContent = String(Math.floor(1e10 + Math.random() * 9e10));
       ticket.classList.remove('is-valid', 'is-punch', 'is-insert', 'is-eject');
-      stamp.innerHTML = ''; status.textContent = 'НЕ АКТИВИРОВАН';
-      validate.disabled = false; vLabel.textContent = 'Активировать';
+      stamp.innerHTML = ''; status.textContent = 'NOT VALIDATED';
+      validate.disabled = false; vLabel.textContent = 'Convalida';
       validator.classList.remove('is-ok', 'is-busy', 'is-chunk'); screen.textContent = 'ATM';
       book.hidden = true;
     };
@@ -302,9 +302,9 @@ class App {
     };
     const stampIt = () => {
       const now = milanNow();
-      stamp.innerHTML = (mode === 'ap' ? 'SALUTE!' : 'АКТИВИРОВАНО') + '<br>' + now.date + ' ' + now.hm;
+      stamp.innerHTML = (mode === 'ap' ? 'SALUTE!' : 'CONVALIDATO') + '<br>' + now.date + ' ' + now.hm;
       ticket.classList.add('is-valid');
-      vLabel.textContent = 'Активирован'; validate.disabled = true; book.hidden = false; status.textContent = 'АКТИВИРОВАНО ' + now.hm;
+      vLabel.textContent = 'Convalidato'; validate.disabled = true; book.hidden = false; status.textContent = 'VALIDATED ' + now.hm;
     };
     const runTram = () => {
       if (tram && !tram.classList.contains('go')) {

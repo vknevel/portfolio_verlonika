@@ -6,11 +6,11 @@
   var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   function current() { return root.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'); }
   function paint() {
-    var dark = current() === 'dark';
+    var dark = current() === 'dark'; var english = true; try { english = localStorage.getItem('portfolio-language') !== 'ru'; } catch(e) {}
     document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
       b.setAttribute('aria-pressed', dark ? 'true' : 'false');
-      b.setAttribute('aria-label', dark ? 'Включить светлую тему' : 'Включить тёмную тему');
-      var l = b.querySelector('.vk-theme-label'); if (l) l.textContent = dark ? 'светлая' : 'тёмная';
+      b.setAttribute('aria-label', english ? (dark ? 'Switch to light theme' : 'Switch to dark theme') : (dark ? 'Включить светлую тему' : 'Включить тёмную тему'));
+      var l = b.querySelector('.vk-theme-label'); if (l) l.textContent = english ? (dark ? 'light' : 'dark') : (dark ? 'светлая' : 'тёмная');
     });
   }
   function announce() { window.dispatchEvent(new CustomEvent('vk-theme', { detail: current() })); }
